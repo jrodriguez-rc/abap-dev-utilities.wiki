@@ -8,7 +8,7 @@ To create a switch just create an entry in view cluster (SM34) `ZADU_SWITCH`
 # Use
 To use the switch just need to instantiate `zcl_adu_switch` using method `get` to get the specific switch, then call to method `is_active`
 
-```
+```abap
     IF zcl_adu_switch=>get( 'TEST' )->is_active( ).
       write( 'Switch TEST is enabled' ).
     ELSE.
@@ -35,7 +35,7 @@ To activate the switch with your own custom logic you need to set the activation
 
 The method `zif_adu_switch_condition->is_active` will receive any data to help you with your own validations
 
-```
+```abap
 INTERFACE zif_adu_switch_condition
   PUBLIC.
 
@@ -51,7 +51,7 @@ ENDINTERFACE.
 ### Example
 An example could be a switch enabled only for purchase orders for a specific purchasing organization
 
-```
+```abap
 CLASS zcl_switch_condition_test DEFINITION
   PUBLIC
   FINAL
