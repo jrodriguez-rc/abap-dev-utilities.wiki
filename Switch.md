@@ -5,6 +5,17 @@ To create a switch just create an entry in view cluster (SM34) `ZADU_SWITCH`
 
 <img width="482" alt="image" src="https://user-images.githubusercontent.com/56556686/224261224-5acf32c0-57d0-4d09-b32f-c510241aa931.png">
 
+# Use
+To use the switch just need to instantiate `zcl_adu_switch` using method `get` to get the specific switch, then call to method `is_active`
+
+```
+    IF zcl_adu_switch=>get( 'TEST' )->is_active( ).
+      write( 'Switch TEST is enabled' ).
+    ELSE.
+      write( 'Switch TEST is disabled' ).
+    ENDIF.
+```
+
 # Activation status
 You can create a new switch and set the activation status:
 * Disabled &#8594; The switch is disabled
